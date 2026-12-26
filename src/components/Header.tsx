@@ -26,7 +26,7 @@ export default function Header() {
           {links.map(([t, h]) => <Link key={h} href={h} style={{ textDecoration: 'none', whiteSpace: 'nowrap' }}>{t}</Link>)}
         </nav>
         <a className="tel" href={`tel:${COMPANY.phone}`} style={{ fontWeight: 700, textDecoration: 'none', fontSize: 18 }}>{COMPANY.phoneText}</a>
-        <a href={COMPANY.zalo} target="_blank" rel="noopener" style={{ display: 'inline-flex', alignItems: 'center', minHeight: 48, padding: '0 20px', background: '#1D4753', color: '#FFFFFF', fontWeight: 600, textDecoration: 'none', borderRadius: 2, whiteSpace: 'nowrap' }}>Nhắn Zalo</a>
+        <a className="zalo" href={COMPANY.zalo} target="_blank" rel="noopener" style={{ display: 'inline-flex', alignItems: 'center', minHeight: 48, padding: '0 20px', background: '#1D4753', color: '#FFFFFF', fontWeight: 600, textDecoration: 'none', borderRadius: 2, whiteSpace: 'nowrap' }}>Nhắn Zalo</a>
         <button type="button" className="burger" onClick={() => setOpen(!open)} aria-expanded={open} aria-controls="menu-dt" aria-label={open ? 'Đóng menu' : 'Mở menu'}>
           {open ? <X size={24} /> : <Menu size={24} />}
         </button>

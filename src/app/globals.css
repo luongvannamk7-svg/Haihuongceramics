@@ -67,7 +67,7 @@ h1, h2, h3 { font-family: var(--font-head); }
 
 @media (max-width: 1000px) {
   .hh .w { padding: 0 20px; }
-  .hh .nav, .hh .tel { display: none !important; }
+  .hh .nav, .hh .tel, .hh .zalo { display: none !important; }
   .hh .top { gap: 12px !important; min-height: 72px !important; }
   .hh .burger { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border: 1.5px solid #1D4753; border-radius: 2px; color: #1D4753; background: #fff; }
   .hh .menu { display: flex; flex-direction: column; padding: 4px 20px 16px; background: #fff; }
