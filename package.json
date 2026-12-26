@@ -13,6 +13,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@fontsource/be-vietnam-pro": "^6.0.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/nodemailer": "^8.0.1",
@@ -27,6 +28,5 @@
     "react-dom": "^19.0.0",
     "tailwindcss": "^4",
     "typescript": "^5"
-  },
-  "devDependencies": {}
+  }
 }

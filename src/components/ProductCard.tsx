@@ -7,7 +7,6 @@ interface Product {
   _id: string
   name: string
   slug: { current: string }
-  price: number
   unit: string
   category?: { name: string; slug: { current: string } }
   images?: Array<{ asset: { url: string } }>
@@ -16,11 +15,12 @@ interface Product {
 }
 
 export default function ProductCard({ product }: { product: Product }) {
-  const imgUrl = product.images?.[0]?.asset?.url || 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80'
+  const imgUrl = product.images?.[0]?.asset?.url || '/home/showroom-trong.jpg'
 
   return (
-    <Link href={`/san-pham/${product.slug.current}`} className="group block bg-white rounded-sm overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 border border-[#E0D8CF]">
-      <div className="relative overflow-hidden aspect-square bg-[#F8F5F0]">
+    <div className="group flex flex-col bg-white rounded-sm overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 border border-[#C9D1D3]">
+      <Link href={`/san-pham/${product.slug.current}`} className="block flex-1">
+      <div className="relative overflow-hidden aspect-square bg-[#EEF2F3]">
         <Image
           src={imgUrl}
           alt={product.name}
@@ -34,7 +34,7 @@ export default function ProductCard({ product }: { product: Product }) {
           </div>
         )}
         <div className="absolute top-0 right-0 bottom-0 left-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300 flex items-end justify-center pb-4 opacity-0 group-hover:opacity-100">
-          <span className="flex items-center gap-2 bg-white text-[#2C2C2C] text-xs font-medium px-4 py-2 rounded-sm shadow-md">
+          <span className="flex items-center gap-2 bg-white text-[#16292F] text-xs font-medium px-4 py-2 rounded-sm shadow-md">
             <Eye size={14} /> Xem chi tiết
           </span>
         </div>
@@ -42,22 +42,24 @@ export default function ProductCard({ product }: { product: Product }) {
 
       <div className="p-4">
         {product.category && (
-          <span className="text-[11px] text-[#C4933F] font-medium uppercase tracking-wide">{product.category.name}</span>
+          <span className="text-[11px] text-[#1D4753] font-medium uppercase tracking-wide">{product.category.name}</span>
         )}
-        <h3 className="text-sm font-semibold text-[#2C2C2C] mt-1 mb-2 line-clamp-2 leading-snug">{product.name}</h3>
+        <h3 className="text-sm font-semibold text-[#16292F] mt-1 mb-2 line-clamp-2 leading-snug">{product.name}</h3>
         {product.shortDescription && (
-          <p className="text-xs text-[#6B6B6B] mb-3 line-clamp-2 leading-relaxed">{product.shortDescription}</p>
+          <p className="text-xs text-[#4C6067] mb-3 line-clamp-2 leading-relaxed">{product.shortDescription}</p>
         )}
-        <div className="mt-auto pt-3 border-t border-[#F0EBE3]">
+      </div>
+      </Link>
+        <div className="mx-4 mb-4 pt-3 border-t border-[#DDE3E4]">
           <a
-            href={`tel:0399925882`}
-            className="w-full flex items-center justify-center gap-2 bg-[#C4933F] hover:bg-[#D4A853] text-white text-xs font-semibold py-2 transition-colors duration-200"
-            onClick={e => e.stopPropagation()}
+            href="https://zalo.me/0399925882"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full flex items-center justify-center gap-2 bg-[#1D4753] hover:bg-[#0F2E37] text-white text-xs font-semibold py-2 transition-colors duration-200"
           >
-            Liên hệ báo giá
+            Nhắn Zalo tư vấn
           </a>
         </div>
-      </div>
-    </Link>
+    </div>
   )
 }

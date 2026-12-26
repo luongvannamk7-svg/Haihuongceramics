@@ -30,7 +30,7 @@ const posts = [
     date: '25/06/2026',
     readTime: '6 phút đọc',
     excerpt: 'Bồn cầu ROY từ Thái Lan với công nghệ xả kép tiết kiệm nước, lớp phủ nano chống bám cặn và thiết kế tối giản hiện đại — đang được ưa chuộng tại các công trình cao cấp Sơn La.',
-    image: '/products/tbvs/roy/bon-cau/z7987388499972_b97c61a56a2e06b1db78b8a9a1a3e3de.jpg',
+    image: '/products/tbvs/roy/bon-cau/z7987388499972_b5bcc31b1d8db5ea7c90a6c33f198708.jpg',
     featured: false,
   },
   {
@@ -54,11 +54,11 @@ export default function BlogPage() {
   return (
     <main>
       {/* Header */}
-      <section className="bg-[#F8F5F0] py-16 border-b border-[#E0D8CF]">
+      <section className="bg-[#EEF2F3] py-16 border-b border-[#C9D1D3]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 text-center">
-          <p className="text-[#C4933F] text-xs font-medium uppercase tracking-[0.3em] mb-2">Kiến Thức & Cảm Hứng</p>
-          <h1 className="text-3xl sm:text-4xl font-bold text-[#2C2C2C] mb-3">Blog Hải Hương Ceramics</h1>
-          <p className="text-[#6B6B6B] max-w-lg mx-auto">
+          <p className="text-[#1D4753] text-xs font-medium uppercase tracking-[0.3em] mb-2">Kiến Thức & Cảm Hứng</p>
+          <h1 className="text-3xl sm:text-4xl font-bold text-[#16292F] mb-3">Blog Hải Hương Ceramics</h1>
+          <p className="text-[#4C6067] max-w-lg mx-auto">
             Kiến thức chuyên sâu về vật liệu xây dựng, bí quyết thi công và xu hướng thiết kế từ đội ngũ chuyên gia tại Mộc Châu.
           </p>
         </div>
@@ -67,7 +67,7 @@ export default function BlogPage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-14">
         {/* Featured post */}
         <div className="mb-12">
-          <Link href={`/blog/${featuredPost.slug}`} className="group grid md:grid-cols-2 gap-0 bg-white border border-[#E0D8CF] overflow-hidden hover:shadow-xl transition-shadow duration-300">
+          <Link href={`/blog/${featuredPost.slug}`} className="group grid md:grid-cols-2 gap-0 bg-white border border-[#C9D1D3] overflow-hidden hover:shadow-xl transition-shadow duration-300">
             <div className="relative aspect-[4/3] md:aspect-auto overflow-hidden">
               <Image
                 src={featuredPost.image}
@@ -77,23 +77,23 @@ export default function BlogPage() {
                 sizes="(max-width: 768px) 100vw, 50vw"
                 priority
               />
-              <span className="absolute top-4 left-4 bg-[#C4933F] text-white text-[11px] font-medium px-3 py-1 uppercase tracking-wide">
+              <span className="absolute top-4 left-4 bg-[#1D4753] text-white text-[11px] font-medium px-3 py-1 uppercase tracking-wide">
                 Nổi bật
               </span>
             </div>
             <div className="p-8 flex flex-col justify-center">
-              <span className="inline-flex items-center gap-1.5 text-[#C4933F] text-xs font-medium uppercase tracking-wide mb-3">
+              <span className="inline-flex items-center gap-1.5 text-[#1D4753] text-xs font-medium uppercase tracking-wide mb-3">
                 <Tag size={12} /> {featuredPost.category}
               </span>
-              <h2 className="text-2xl font-bold text-[#2C2C2C] mb-3 leading-snug group-hover:text-[#C4933F] transition-colors">
+              <h2 className="text-2xl font-bold text-[#16292F] mb-3 leading-snug group-hover:text-[#1D4753] transition-colors">
                 {featuredPost.title}
               </h2>
-              <p className="text-sm text-[#6B6B6B] leading-relaxed mb-5">{featuredPost.excerpt}</p>
-              <div className="flex items-center gap-4 text-xs text-[#9B8E82] mb-6">
+              <p className="text-sm text-[#4C6067] leading-relaxed mb-5">{featuredPost.excerpt}</p>
+              <div className="flex items-center gap-4 text-xs text-[#4C6067] mb-6">
                 <span className="flex items-center gap-1"><User size={12} /> {featuredPost.author}</span>
                 <span className="flex items-center gap-1"><Clock size={12} /> {featuredPost.readTime}</span>
               </div>
-              <span className="inline-flex items-center gap-2 text-sm font-semibold text-[#C4933F] group-hover:gap-3 transition-all">
+              <span className="inline-flex items-center gap-2 text-sm font-semibold text-[#1D4753] group-hover:gap-3 transition-all">
                 Đọc tiếp <ArrowRight size={15} />
               </span>
             </div>
@@ -106,7 +106,7 @@ export default function BlogPage() {
             <Link
               key={post.id}
               href={`/blog/${post.slug}`}
-              className="group bg-white border border-[#E0D8CF] overflow-hidden hover:shadow-lg transition-shadow duration-300"
+              className="group bg-white border border-[#C9D1D3] overflow-hidden hover:shadow-lg transition-shadow duration-300"
             >
               <div className="relative aspect-[16/9] overflow-hidden">
                 <Image
@@ -118,14 +118,14 @@ export default function BlogPage() {
                 />
               </div>
               <div className="p-5">
-                <span className="inline-flex items-center gap-1 text-[#C4933F] text-[11px] font-medium uppercase tracking-wide mb-2">
+                <span className="inline-flex items-center gap-1 text-[#1D4753] text-[11px] font-medium uppercase tracking-wide mb-2">
                   <Tag size={10} /> {post.category}
                 </span>
-                <h3 className="font-bold text-[#2C2C2C] text-sm mb-2 leading-snug line-clamp-2 group-hover:text-[#C4933F] transition-colors">
+                <h3 className="font-bold text-[#16292F] text-sm mb-2 leading-snug line-clamp-2 group-hover:text-[#1D4753] transition-colors">
                   {post.title}
                 </h3>
-                <p className="text-xs text-[#6B6B6B] leading-relaxed mb-4 line-clamp-3">{post.excerpt}</p>
-                <div className="flex items-center justify-between text-[11px] text-[#9B8E82] border-t border-[#F0EBE3] pt-3 mt-auto">
+                <p className="text-xs text-[#4C6067] leading-relaxed mb-4 line-clamp-3">{post.excerpt}</p>
+                <div className="flex items-center justify-between text-[11px] text-[#4C6067] border-t border-[#DDE3E4] pt-3 mt-auto">
                   <span className="flex items-center gap-1"><User size={11} /> {post.author}</span>
                   <span className="flex items-center gap-1"><Clock size={11} /> {post.readTime}</span>
                 </div>

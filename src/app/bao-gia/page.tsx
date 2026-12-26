@@ -52,11 +52,11 @@ export default function QuotePage() {
   }
 
   return (
-    <main className="bg-[#F8F5F0] min-h-screen">
+    <main className="bg-[#EEF2F3] min-h-screen">
       {/* Header */}
-      <div className="bg-[#2C2C2C] py-16">
+      <div className="bg-[#16292F] py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center text-white">
-          <p className="text-[#C4933F] text-xs font-medium uppercase tracking-[0.3em] mb-3">Miễn Phí</p>
+          <p className="text-[#1D4753] text-xs font-medium uppercase tracking-[0.3em] mb-3">Miễn Phí</p>
           <h1 className="text-3xl sm:text-4xl font-bold mb-3">Yêu Cầu Báo Giá</h1>
           <p className="text-gray-300 text-sm max-w-lg mx-auto">
             Điền thông tin công trình, chúng tôi sẽ gửi báo giá chi tiết trong vòng 2 giờ làm việc.
@@ -67,8 +67,8 @@ export default function QuotePage() {
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-14 grid lg:grid-cols-3 gap-10">
         {/* Left: contact info */}
         <div className="space-y-6 lg:order-2">
-          <div className="bg-white border border-[#E0D8CF] p-6">
-            <h3 className="font-bold text-[#2C2C2C] mb-4 text-sm">Liên Hệ Trực Tiếp</h3>
+          <div className="bg-white border border-[#C9D1D3] p-6">
+            <h3 className="font-bold text-[#16292F] mb-4 text-sm">Liên Hệ Trực Tiếp</h3>
             <div className="space-y-4">
               {[
                 { icon: Phone, label: 'Hotline / Zalo', value: '0399.925.882', href: 'tel:0399925882' },
@@ -76,15 +76,15 @@ export default function QuotePage() {
                 { icon: Clock, label: 'Giờ làm việc', value: 'T2–T7: 8:00 – 17:30', href: undefined },
               ].map(({ icon: Icon, label, value, href }) => (
                 <div key={label} className="flex gap-3">
-                  <div className="w-8 h-8 bg-[#C4933F]/10 flex items-center justify-center shrink-0">
-                    <Icon size={15} className="text-[#C4933F]" />
+                  <div className="w-8 h-8 bg-[#1D4753]/10 flex items-center justify-center shrink-0">
+                    <Icon size={15} className="text-[#1D4753]" />
                   </div>
                   <div>
-                    <p className="text-[10px] text-[#9B8E82] font-medium">{label}</p>
+                    <p className="text-[10px] text-[#4C6067] font-medium">{label}</p>
                     {href ? (
-                      <a href={href} className="text-xs text-[#2C2C2C] hover:text-[#C4933F] transition-colors font-medium">{value}</a>
+                      <a href={href} className="text-xs text-[#16292F] hover:text-[#1D4753] transition-colors font-medium">{value}</a>
                     ) : (
-                      <p className="text-xs text-[#2C2C2C] font-medium">{value}</p>
+                      <p className="text-xs text-[#16292F] font-medium">{value}</p>
                     )}
                   </div>
                 </div>
@@ -92,7 +92,7 @@ export default function QuotePage() {
             </div>
           </div>
 
-          <div className="bg-[#C4933F] p-6 text-white">
+          <div className="bg-[#1D4753] p-6 text-white">
             <h3 className="font-bold mb-3 text-sm">Cam Kết Của Chúng Tôi</h3>
             <ul className="space-y-2 text-xs text-white/90">
               {[
@@ -114,45 +114,45 @@ export default function QuotePage() {
         {/* Right: form */}
         <div className="lg:col-span-2 lg:order-1">
           {sent ? (
-            <div className="bg-white border border-[#E0D8CF] p-12 text-center">
+            <div className="bg-white border border-[#C9D1D3] p-12 text-center">
               <div className="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-5">
                 <Check size={36} className="text-green-600" />
               </div>
-              <h2 className="text-2xl font-bold text-[#2C2C2C] mb-3">Gửi Thành Công!</h2>
-              <p className="text-[#6B6B6B] mb-6 text-sm max-w-sm mx-auto">
+              <h2 className="text-2xl font-bold text-[#16292F] mb-3">Gửi Thành Công!</h2>
+              <p className="text-[#4C6067] mb-6 text-sm max-w-sm mx-auto">
                 Chúng tôi đã nhận được yêu cầu của bạn. Chuyên viên tư vấn sẽ liên hệ trong vòng 2 giờ làm việc.
               </p>
               <a
                 href="/san-pham"
-                className="inline-flex items-center gap-2 bg-[#C4933F] text-white px-6 py-3 text-sm font-semibold hover:bg-[#D4A853] transition-colors"
+                className="inline-flex items-center gap-2 bg-[#1D4753] text-white px-6 py-3 text-sm font-semibold hover:bg-[#0F2E37] transition-colors"
               >
                 Khám Phá Thêm Sản Phẩm <ArrowRight size={15} />
               </a>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} className="bg-white border border-[#E0D8CF] p-8 space-y-6">
-              <h2 className="font-bold text-[#2C2C2C] text-lg">Thông Tin Yêu Cầu</h2>
+            <form onSubmit={handleSubmit} className="bg-white border border-[#C9D1D3] p-8 space-y-6">
+              <h2 className="font-bold text-[#16292F] text-lg">Thông Tin Yêu Cầu</h2>
 
               {/* Contact info */}
               <div className="grid sm:grid-cols-2 gap-5">
                 <div>
-                  <label className="block text-xs font-medium text-[#2C2C2C] mb-1.5">Họ và tên <span className="text-red-500">*</span></label>
-                  <input required value={form.name} onChange={e => setForm(f => ({ ...f, name: e.target.value }))} placeholder="Nguyễn Văn A" className="w-full border border-[#E0D8CF] px-3 py-2.5 text-sm focus:outline-none focus:border-[#C4933F]" />
+                  <label className="block text-xs font-medium text-[#16292F] mb-1.5">Họ và tên <span className="text-red-500">*</span></label>
+                  <input required value={form.name} onChange={e => setForm(f => ({ ...f, name: e.target.value }))} placeholder="Nguyễn Văn A" className="w-full border border-[#C9D1D3] px-3 py-2.5 text-sm focus:outline-none focus:border-[#1D4753]" />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#2C2C2C] mb-1.5">Số điện thoại <span className="text-red-500">*</span></label>
-                  <input required type="tel" value={form.phone} onChange={e => setForm(f => ({ ...f, phone: e.target.value }))} placeholder="0901.234.567" className="w-full border border-[#E0D8CF] px-3 py-2.5 text-sm focus:outline-none focus:border-[#C4933F]" />
+                  <label className="block text-xs font-medium text-[#16292F] mb-1.5">Số điện thoại <span className="text-red-500">*</span></label>
+                  <input required type="tel" value={form.phone} onChange={e => setForm(f => ({ ...f, phone: e.target.value }))} placeholder="0901.234.567" className="w-full border border-[#C9D1D3] px-3 py-2.5 text-sm focus:outline-none focus:border-[#1D4753]" />
                 </div>
               </div>
 
               <div className="grid sm:grid-cols-2 gap-5">
                 <div>
-                  <label className="block text-xs font-medium text-[#2C2C2C] mb-1.5">Email</label>
-                  <input type="email" value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))} placeholder="email@example.com" className="w-full border border-[#E0D8CF] px-3 py-2.5 text-sm focus:outline-none focus:border-[#C4933F]" />
+                  <label className="block text-xs font-medium text-[#16292F] mb-1.5">Email</label>
+                  <input type="email" value={form.email} onChange={e => setForm(f => ({ ...f, email: e.target.value }))} placeholder="email@example.com" className="w-full border border-[#C9D1D3] px-3 py-2.5 text-sm focus:outline-none focus:border-[#1D4753]" />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#2C2C2C] mb-1.5">Loại công trình</label>
-                  <select value={form.projectType} onChange={e => setForm(f => ({ ...f, projectType: e.target.value }))} className="w-full border border-[#E0D8CF] px-3 py-2.5 text-sm focus:outline-none focus:border-[#C4933F] bg-white">
+                  <label className="block text-xs font-medium text-[#16292F] mb-1.5">Loại công trình</label>
+                  <select value={form.projectType} onChange={e => setForm(f => ({ ...f, projectType: e.target.value }))} className="w-full border border-[#C9D1D3] px-3 py-2.5 text-sm focus:outline-none focus:border-[#1D4753] bg-white">
                     <option value="">Chọn loại công trình</option>
                     {['Biệt thự / Nhà ở', 'Căn hộ chung cư', 'Khách sạn / Resort', 'Văn phòng / Thương mại', 'Nhà hàng / F&B', 'Khác'].map(t => <option key={t} value={t}>{t}</option>)}
                   </select>
@@ -161,7 +161,7 @@ export default function QuotePage() {
 
               {/* Product categories */}
               <div>
-                <label className="block text-xs font-medium text-[#2C2C2C] mb-2.5">Sản phẩm cần báo giá <span className="text-red-500">*</span></label>
+                <label className="block text-xs font-medium text-[#16292F] mb-2.5">Sản phẩm cần báo giá <span className="text-red-500">*</span></label>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
                   {productCategories.map(cat => (
                     <button
@@ -170,8 +170,8 @@ export default function QuotePage() {
                       onClick={() => toggleCategory(cat)}
                       className={`text-xs py-2.5 px-3 border text-left transition-colors ${
                         form.categories.includes(cat)
-                          ? 'bg-[#C4933F] text-white border-[#C4933F]'
-                          : 'bg-white text-[#6B6B6B] border-[#E0D8CF] hover:border-[#C4933F]'
+                          ? 'bg-[#1D4753] text-white border-[#1D4753]'
+                          : 'bg-white text-[#4C6067] border-[#C9D1D3] hover:border-[#1D4753]'
                       }`}
                     >
                       {cat}
@@ -182,12 +182,12 @@ export default function QuotePage() {
 
               <div className="grid sm:grid-cols-2 gap-5">
                 <div>
-                  <label className="block text-xs font-medium text-[#2C2C2C] mb-1.5">Diện tích cần thi công (m²)</label>
-                  <input type="number" min="0" value={form.area} onChange={e => setForm(f => ({ ...f, area: e.target.value }))} placeholder="Ví dụ: 150" className="w-full border border-[#E0D8CF] px-3 py-2.5 text-sm focus:outline-none focus:border-[#C4933F]" />
+                  <label className="block text-xs font-medium text-[#16292F] mb-1.5">Diện tích cần thi công (m²)</label>
+                  <input type="number" min="0" value={form.area} onChange={e => setForm(f => ({ ...f, area: e.target.value }))} placeholder="Ví dụ: 150" className="w-full border border-[#C9D1D3] px-3 py-2.5 text-sm focus:outline-none focus:border-[#1D4753]" />
                 </div>
                 <div>
-                  <label className="block text-xs font-medium text-[#2C2C2C] mb-1.5">Ngân sách dự kiến</label>
-                  <select value={form.budget} onChange={e => setForm(f => ({ ...f, budget: e.target.value }))} className="w-full border border-[#E0D8CF] px-3 py-2.5 text-sm focus:outline-none focus:border-[#C4933F] bg-white">
+                  <label className="block text-xs font-medium text-[#16292F] mb-1.5">Ngân sách dự kiến</label>
+                  <select value={form.budget} onChange={e => setForm(f => ({ ...f, budget: e.target.value }))} className="w-full border border-[#C9D1D3] px-3 py-2.5 text-sm focus:outline-none focus:border-[#1D4753] bg-white">
                     <option value="">Chọn ngân sách</option>
                     {['Dưới 50 triệu', '50 – 100 triệu', '100 – 300 triệu', '300 – 500 triệu', 'Trên 500 triệu'].map(b => <option key={b} value={b}>{b}</option>)}
                   </select>
@@ -195,18 +195,18 @@ export default function QuotePage() {
               </div>
 
               <div>
-                <label className="block text-xs font-medium text-[#2C2C2C] mb-1.5">Ghi chú thêm</label>
-                <textarea rows={4} value={form.message} onChange={e => setForm(f => ({ ...f, message: e.target.value }))} placeholder="Mô tả thêm về yêu cầu thiết kế, phong cách mong muốn, hoặc câu hỏi cụ thể..." className="w-full border border-[#E0D8CF] px-3 py-2.5 text-sm focus:outline-none focus:border-[#C4933F] resize-none" />
+                <label className="block text-xs font-medium text-[#16292F] mb-1.5">Ghi chú thêm</label>
+                <textarea rows={4} value={form.message} onChange={e => setForm(f => ({ ...f, message: e.target.value }))} placeholder="Mô tả thêm về yêu cầu thiết kế, phong cách mong muốn, hoặc câu hỏi cụ thể..." className="w-full border border-[#C9D1D3] px-3 py-2.5 text-sm focus:outline-none focus:border-[#1D4753] resize-none" />
               </div>
 
               <button
                 type="submit"
                 disabled={loading || form.categories.length === 0}
-                className="w-full bg-[#C4933F] hover:bg-[#D4A853] disabled:opacity-60 disabled:cursor-not-allowed text-white py-4 font-semibold text-sm transition-colors flex items-center justify-center gap-2"
+                className="w-full bg-[#1D4753] hover:bg-[#0F2E37] disabled:opacity-60 disabled:cursor-not-allowed text-white py-4 font-semibold text-sm transition-colors flex items-center justify-center gap-2"
               >
                 {loading ? 'Đang gửi...' : (<>Gửi Yêu Cầu Báo Giá <ArrowRight size={16} /></>)}
               </button>
-              <p className="text-center text-[11px] text-[#9B8E82]">* Vui lòng chọn ít nhất một danh mục sản phẩm</p>
+              <p className="text-center text-[11px] text-[#4C6067]">* Vui lòng chọn ít nhất một danh mục sản phẩm</p>
             </form>
           )}
         </div>

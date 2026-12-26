@@ -1,3 +1,4 @@
+import { escapeHtml } from '@/lib/escapeHtml'
 import { NextResponse } from 'next/server'
 
 export async function POST(req: Request) {
@@ -10,12 +11,12 @@ export async function POST(req: Request) {
 
     const subject = `[Tư Vấn] ${name} – ${phone}`
     const htmlBody = `
-      <h2 style="color:#C4933F">Yêu Cầu Tư Vấn Mới</h2>
+      <h2 style="color:#1D4753">Yêu Cầu Tư Vấn Mới</h2>
       <table style="border-collapse:collapse;width:100%">
-        <tr><td style="padding:8px;border:1px solid #eee;font-weight:bold;width:120px">Họ tên</td><td style="padding:8px;border:1px solid #eee">${name}</td></tr>
-        <tr><td style="padding:8px;border:1px solid #eee;font-weight:bold">Điện thoại</td><td style="padding:8px;border:1px solid #eee">${phone}</td></tr>
-        <tr><td style="padding:8px;border:1px solid #eee;font-weight:bold">Email</td><td style="padding:8px;border:1px solid #eee">${email || 'Không có'}</td></tr>
-        <tr><td style="padding:8px;border:1px solid #eee;font-weight:bold">Nội dung</td><td style="padding:8px;border:1px solid #eee">${message}</td></tr>
+        <tr><td style="padding:8px;border:1px solid #eee;font-weight:bold;width:120px">Họ tên</td><td style="padding:8px;border:1px solid #eee">${escapeHtml(name)}</td></tr>
+        <tr><td style="padding:8px;border:1px solid #eee;font-weight:bold">Điện thoại</td><td style="padding:8px;border:1px solid #eee">${escapeHtml(phone)}</td></tr>
+        <tr><td style="padding:8px;border:1px solid #eee;font-weight:bold">Email</td><td style="padding:8px;border:1px solid #eee">${escapeHtml(email || 'Không có')}</td></tr>
+        <tr><td style="padding:8px;border:1px solid #eee;font-weight:bold">Nội dung</td><td style="padding:8px;border:1px solid #eee">${escapeHtml(message)}</td></tr>
       </table>
     `
 
@@ -37,7 +38,8 @@ export async function POST(req: Request) {
         replyTo: email || undefined,
       })
     } else {
-      console.log('[Contact form]', { name, phone, email, message })
+      console.error('Chưa cấu hình SMTP: không gửi được email từ form')
+      return NextResponse.json({ success: false, error: 'Chưa cấu hình email' }, { status: 503 })
     }
 
     return NextResponse.json({ success: true })

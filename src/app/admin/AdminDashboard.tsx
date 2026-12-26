@@ -30,9 +30,9 @@ export default function AdminDashboard() {
   return (
     <div className="min-h-screen bg-gray-50 flex">
       {/* Sidebar */}
-      <aside className={`${sidebarOpen ? 'w-60' : 'w-16'} bg-[#2C2C2C] text-white flex flex-col transition-all duration-300 shrink-0`}>
+      <aside className={`${sidebarOpen ? 'w-60' : 'w-16'} bg-[#16292F] text-white flex flex-col transition-all duration-300 shrink-0`}>
         <div className="p-4 border-b border-white/10 flex items-center gap-3">
-          <div className="w-8 h-8 bg-[#C4933F] flex items-center justify-center shrink-0">
+          <div className="w-8 h-8 bg-[#1D4753] flex items-center justify-center shrink-0">
             <span className="text-white font-bold text-sm">HH</span>
           </div>
           {sidebarOpen && <span className="font-bold text-sm">Admin Panel</span>}
@@ -44,7 +44,7 @@ export default function AdminDashboard() {
               key={item.id}
               onClick={() => setTab(item.id)}
               className={`w-full flex items-center gap-3 px-3 py-2.5 text-sm font-medium rounded transition-colors ${
-                tab === item.id ? 'bg-[#C4933F] text-white' : 'text-gray-400 hover:bg-white/10 hover:text-white'
+                tab === item.id ? 'bg-[#1D4753] text-white' : 'text-gray-400 hover:bg-white/10 hover:text-white'
               }`}
             >
               <item.icon size={18} className="shrink-0" />
@@ -91,7 +91,7 @@ export default function AdminDashboard() {
                   <div key={s.label} className="bg-white rounded border border-gray-200 p-5">
                     <div className="flex items-center justify-between mb-3">
                       <p className="text-xs text-gray-500 font-medium">{s.label}</p>
-                      <s.icon size={16} className="text-[#C4933F]" />
+                      <s.icon size={16} className="text-[#1D4753]" />
                     </div>
                     <p className="text-2xl font-bold text-gray-800 mb-1">{s.value}</p>
                     <p className="text-xs text-green-600 flex items-center gap-1"><TrendingUp size={10} /> {s.change}</p>
@@ -103,7 +103,7 @@ export default function AdminDashboard() {
               <div className="bg-white rounded border border-gray-200 p-6">
                 <h2 className="font-bold text-gray-800 mb-4">Thao Tác Nhanh</h2>
                 <div className="flex flex-wrap gap-3">
-                  <button onClick={() => setTab('products')} className="flex items-center gap-2 bg-[#C4933F] text-white px-4 py-2.5 text-sm font-medium hover:bg-[#D4A853] transition-colors rounded">
+                  <button onClick={() => setTab('products')} className="flex items-center gap-2 bg-[#1D4753] text-white px-4 py-2.5 text-sm font-medium hover:bg-[#0F2E37] transition-colors rounded">
                     <Plus size={15} /> Thêm sản phẩm
                   </button>
                   <button onClick={() => setTab('blog')} className="flex items-center gap-2 border border-gray-200 text-gray-700 px-4 py-2.5 text-sm font-medium hover:bg-gray-50 transition-colors rounded">
@@ -119,7 +119,7 @@ export default function AdminDashboard() {
               <div className="bg-white rounded border border-gray-200 p-6">
                 <div className="flex items-center justify-between mb-4">
                   <h2 className="font-bold text-gray-800">Sản Phẩm Gần Đây</h2>
-                  <button onClick={() => setTab('products')} className="text-xs text-[#C4933F] font-medium">Xem tất cả →</button>
+                  <button onClick={() => setTab('products')} className="text-xs text-[#1D4753] font-medium">Xem tất cả →</button>
                 </div>
                 <div className="space-y-3">
                   {mockProducts.slice(0, 5).map(p => (
@@ -129,7 +129,7 @@ export default function AdminDashboard() {
                         <p className="text-xs text-gray-500">{p.category.name}</p>
                       </div>
                       <div className="flex items-center gap-3">
-                        <span className="text-sm font-bold text-[#C4933F]">{p.price.toLocaleString('vi-VN')}₫/{p.unit}</span>
+                        
                         <span className={`text-[10px] px-2 py-0.5 rounded-full font-medium ${p.inStock ? 'bg-green-50 text-green-700' : 'bg-red-50 text-red-600'}`}>
                           {p.inStock ? 'Còn hàng' : 'Hết hàng'}
                         </span>
@@ -146,7 +146,7 @@ export default function AdminDashboard() {
             <div className="space-y-5">
               <div className="flex items-center justify-between">
                 <p className="text-sm text-gray-500">{mockProducts.length} sản phẩm</p>
-                <button className="flex items-center gap-2 bg-[#C4933F] text-white px-4 py-2.5 text-sm font-medium hover:bg-[#D4A853] transition-colors rounded">
+                <button className="flex items-center gap-2 bg-[#1D4753] text-white px-4 py-2.5 text-sm font-medium hover:bg-[#0F2E37] transition-colors rounded">
                   <Plus size={15} /> Thêm sản phẩm
                 </button>
               </div>
@@ -154,7 +154,7 @@ export default function AdminDashboard() {
               {/* Category filter */}
               <div className="flex gap-2 flex-wrap">
                 {['Tất cả', ...mockCategories.map(c => c.name)].map(cat => (
-                  <button key={cat} className="px-3 py-1.5 text-xs border border-gray-200 rounded hover:border-[#C4933F] hover:text-[#C4933F] transition-colors bg-white">
+                  <button key={cat} className="px-3 py-1.5 text-xs border border-gray-200 rounded hover:border-[#1D4753] hover:text-[#1D4753] transition-colors bg-white">
                     {cat}
                   </button>
                 ))}
@@ -167,7 +167,7 @@ export default function AdminDashboard() {
                       <th className="text-left px-5 py-3 text-xs font-semibold text-gray-600 uppercase tracking-wide">Sản phẩm</th>
                       <th className="text-left px-5 py-3 text-xs font-semibold text-gray-600 uppercase tracking-wide hidden md:table-cell">Danh mục</th>
                       <th className="text-left px-5 py-3 text-xs font-semibold text-gray-600 uppercase tracking-wide hidden lg:table-cell">Mã SKU</th>
-                      <th className="text-right px-5 py-3 text-xs font-semibold text-gray-600 uppercase tracking-wide">Giá</th>
+                      <th className="text-right px-5 py-3 text-xs font-semibold text-gray-600 uppercase tracking-wide">Đơn vị</th>
                       <th className="text-center px-5 py-3 text-xs font-semibold text-gray-600 uppercase tracking-wide">Trạng thái</th>
                       <th className="text-right px-5 py-3 text-xs font-semibold text-gray-600 uppercase tracking-wide">Thao tác</th>
                     </tr>
@@ -178,7 +178,7 @@ export default function AdminDashboard() {
                         <td className="px-5 py-3.5">
                           <div>
                             <p className="font-medium text-gray-800 text-sm">{p.name}</p>
-                            {p.isFeatured && <span className="text-[10px] text-[#C4933F] font-medium">★ Nổi bật</span>}
+                            {p.isFeatured && <span className="text-[10px] text-[#1D4753] font-medium">★ Nổi bật</span>}
                           </div>
                         </td>
                         <td className="px-5 py-3.5 hidden md:table-cell">
@@ -188,8 +188,7 @@ export default function AdminDashboard() {
                           <span className="text-xs font-mono text-gray-500">{p._id}</span>
                         </td>
                         <td className="px-5 py-3.5 text-right">
-                          <span className="text-sm font-semibold text-[#C4933F]">{p.price.toLocaleString('vi-VN')}₫</span>
-                          <span className="text-xs text-gray-400">/{p.unit}</span>
+                          <span className="text-xs text-gray-400">{p.unit}</span>
                         </td>
                         <td className="px-5 py-3.5 text-center">
                           <span className={`inline-block text-[11px] px-2 py-0.5 rounded-full font-medium ${p.inStock ? 'bg-green-50 text-green-700' : 'bg-red-50 text-red-600'}`}>
@@ -219,7 +218,7 @@ export default function AdminDashboard() {
             <div className="space-y-5">
               <div className="flex items-center justify-between">
                 <p className="text-sm text-gray-500">6 bài viết</p>
-                <button className="flex items-center gap-2 bg-[#C4933F] text-white px-4 py-2.5 text-sm font-medium hover:bg-[#D4A853] transition-colors rounded">
+                <button className="flex items-center gap-2 bg-[#1D4753] text-white px-4 py-2.5 text-sm font-medium hover:bg-[#0F2E37] transition-colors rounded">
                   <Plus size={15} /> Viết bài mới
                 </button>
               </div>

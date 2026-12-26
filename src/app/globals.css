@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --color-cream: #F8F5F0;
-  --color-stone: #E8E0D5;
-  --color-warm-gray: #9B8E82;
-  --color-charcoal: #2C2C2C;
-  --color-gold: #C4933F;
-  --color-gold-light: #D4A853;
-  --color-text-primary: #1A1A1A;
-  --color-text-secondary: #6B6B6B;
-  --color-border: #E0D8CF;
+  --color-cream: #EEF2F3;
+  --color-stone: #DDE3E4;
+  --color-warm-gray: #4C6067;
+  --color-charcoal: #16292F;
+  --color-gold: #1D4753;
+  --color-gold-light: #0F2E37;
+  --color-text-primary: #16292F;
+  --color-text-secondary: #4C6067;
+  --color-border: #C9D1D3;
 }
 
 @theme inline {
@@ -27,7 +27,7 @@ html {
 }
 
 body {
-  background: var(--color-cream);
+  background: #FFFFFF;
   color: var(--color-text-primary);
   font-family: 'Be Vietnam Pro', 'Arial', sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -46,3 +46,52 @@ body {
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
+
+:root {
+  --font-head: 'Be Vietnam Pro', Arial, sans-serif;
+}
+
+h1, h2, h3 { font-family: var(--font-head); }
+[id] { scroll-margin-top: 100px; }
+
+/* Trang chủ, đầu trang, chân trang */
+.hh { font-size: 16px; line-height: 1.6; color: #16292F; }
+.hh a { color: #1D4753; text-decoration: underline; }
+.hh a:hover { color: #0F2E37; }
+.hh h1, .hh h2, .hh h3 { font-weight: 700; letter-spacing: -.015em; margin: 0; text-wrap: balance; }
+.hh button { font: inherit; cursor: pointer; }
+.hh :is(button, a, input, select, textarea):focus-visible { outline: 3px solid #6AA0CB; outline-offset: 2px; }
+.hh .w { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
+.hh.bar, .hh .burger { display: none; }
+.hh .menu { display: none; }
+
+@media (max-width: 1000px) {
+  .hh .w { padding: 0 20px; }
+  .hh .nav, .hh .tel { display: none !important; }
+  .hh .top { gap: 12px !important; min-height: 72px !important; }
+  .hh .burger { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border: 1.5px solid #1D4753; border-radius: 2px; color: #1D4753; background: #fff; }
+  .hh .menu { display: flex; flex-direction: column; padding: 4px 20px 16px; background: #fff; }
+  .hh .menu a { display: flex; align-items: center; min-height: 48px; font-weight: 600; text-decoration: none; border-bottom: 1px solid #DDE3E4; }
+  .hh .two { grid-template-columns: minmax(0, 1fr) !important; gap: 32px !important; }
+  .hh .g4 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+  .hh .g3 { grid-template-columns: minmax(0, 1fr) !important; }
+  .hh h1 { font-size: 40px !important; }
+  .hh h2 { font-size: 30px !important; }
+  .hh .sec { padding-top: 64px !important; padding-bottom: 64px !important; }
+  .hh .br { display: flex !important; flex-wrap: wrap; }
+  .hh .br li { font-size: 24px !important; }
+  .hh.bar { display: grid; position: sticky; bottom: 0; z-index: 30; }
+  .hh .sz { display: grid !important; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px !important; width: 100%; }
+  .hh .sz button { min-width: 0 !important; padding: 10px 2px !important; font-size: 14px; white-space: nowrap; }
+  .hh .pick { grid-template-columns: 104px minmax(0, 1fr) !important; }
+  .hh .pick .cta { grid-column: 1 / -1; }
+}
+
+/* Trang công trình */
+.du-an { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.du-an img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.du-an img:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; object-position: 50% 70%; }
+.du-an[data-count='4'] img:not(:first-child) { aspect-ratio: 3 / 4; }
+.du-an[data-count='3'] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.du-an[data-count='2'] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.du-an[data-count='2'] img { grid-column: auto; aspect-ratio: 4 / 3; }
