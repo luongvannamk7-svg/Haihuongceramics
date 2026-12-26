@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { Phone, ChevronRight, Check, Package, Ruler, MessageCircle } from 'lucide-react'
 import { mockProducts } from '@/lib/mockData'
 import ProductCard from '@/components/ProductCard'
+import { media } from '@/lib/media'
 
 export default function ProductDetailPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = use(params)
@@ -22,7 +23,7 @@ export default function ProductDetailPage({ params }: { params: Promise<{ slug: 
 
   const images = product.images?.length
     ? product.images.map(i => i.asset.url)
-    : ['/home/showroom-trong.jpg']
+    : [media['showroom-trong.jpg']]
 
   const related = mockProducts.filter(p => p._id !== product._id && p.category.slug.current === product.category.slug.current).slice(0, 4)
 

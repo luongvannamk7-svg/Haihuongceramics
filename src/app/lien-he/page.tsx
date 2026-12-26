@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { COMPANY } from '@/lib/company'
 import { sendForm } from '@/lib/sendForm'
 import { Phone, Mail, MapPin, Clock, Check } from 'lucide-react'
+import { media } from '@/lib/media'
 
 export default function ContactPage() {
   const [form, setForm] = useState({ name: '', phone: '', email: '', message: '' })
@@ -59,7 +60,7 @@ export default function ContactPage() {
           </div>
 
           <a href={COMPANY.showroomMap} target="_blank" rel="noopener noreferrer" className="block bg-white border border-[#C9D1D3]">
-            <img src="/home/showroom2.jpg" alt="Mặt tiền showroom Hải Hương" className="w-full aspect-video object-cover object-[50%_89%]" />
+            <img src={media['showroom2.jpg']} alt="Mặt tiền showroom Hải Hương" className="w-full aspect-video object-cover object-[50%_89%]" />
             <span className="block p-4 text-sm font-semibold text-[#1D4753]">Chỉ đường đến showroom trên Google Maps</span>
           </a>
         </div>

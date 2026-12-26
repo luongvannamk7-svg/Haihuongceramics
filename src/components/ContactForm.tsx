@@ -2,6 +2,7 @@
 import { useState } from 'react'
 import { COMPANY } from '@/lib/company'
 import { sendForm } from '@/lib/sendForm'
+import { media } from '@/lib/media'
 
 const field = { boxSizing: 'border-box', width: '100%', height: 52, padding: '0 14px', font: 'inherit', background: '#FFFFFF', border: '1.5px solid #7D9197', borderRadius: 2 } as const
 const label = { display: 'block', fontWeight: 600, marginBottom: 6 } as const
@@ -25,7 +26,7 @@ export default function ContactForm() {
           <p style={{ margin: '16px 0 0', fontSize: 18 }}>Gọi, nhắn Zalo hoặc để lại số, chúng tôi liên hệ lại.</p>
           <p style={{ margin: '20px 0 0' }}><a href={`tel:${COMPANY.phone}`} style={{ fontFamily: 'var(--font-head)', fontWeight: 700, fontSize: 40, textDecoration: 'none' }}>{COMPANY.phoneText}</a></p>
           <p style={{ margin: '4px 0 0' }}><a href={`mailto:${COMPANY.email}`}>{COMPANY.email}</a></p>
-          <img src="/home/showroom-trong.jpg" alt="Bên trong showroom: tường trưng bày gạch mẫu và các mẫu lavabo" loading="lazy" style={{ display: 'block', width: '100%', aspectRatio: '5 / 2', objectFit: 'cover', objectPosition: '50% 60%', marginTop: 28 }} />
+          <img src={media['showroom-trong.jpg']} alt="Bên trong showroom: tường trưng bày gạch mẫu và các mẫu lavabo" loading="lazy" style={{ display: 'block', width: '100%', aspectRatio: '5 / 2', objectFit: 'cover', objectPosition: '50% 60%', marginTop: 28 }} />
         </div>
         <form onSubmit={submit} style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
           <div><label htmlFor="ten" style={label}>Tên của bạn</label><input id="ten" name="name" required autoComplete="name" style={field} /></div>

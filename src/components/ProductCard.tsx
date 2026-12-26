@@ -2,6 +2,7 @@
 import Link from 'next/link'
 import Image from 'next/image'
 import { Eye } from 'lucide-react'
+import { media } from '@/lib/media'
 
 interface Product {
   _id: string
@@ -15,7 +16,7 @@ interface Product {
 }
 
 export default function ProductCard({ product }: { product: Product }) {
-  const imgUrl = product.images?.[0]?.asset?.url || '/home/showroom-trong.jpg'
+  const imgUrl = product.images?.[0]?.asset?.url || media['showroom-trong.jpg']
 
   return (
     <div className="group flex flex-col bg-white rounded-sm overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 border border-[#C9D1D3]">

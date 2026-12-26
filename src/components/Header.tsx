@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { useState } from 'react'
 import { Menu, X } from 'lucide-react'
 import { COMPANY } from '@/lib/company'
+import { media } from '@/lib/media'
 
 const links = [
   ['Sản phẩm', '/san-pham'],
@@ -19,7 +20,7 @@ export default function Header() {
     <header className="hh" style={{ position: 'sticky', top: 0, zIndex: 40, background: '#FFFFFF', borderBottom: '1px solid #DDE3E4' }}>
       <div className="w top" style={{ display: 'flex', alignItems: 'center', gap: 32, minHeight: 84 }}>
         <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: 12, textDecoration: 'none', marginRight: 'auto' }}>
-          <img src="/home/logomark.png" alt="" width={52} height={53} style={{ width: 52, height: 53 }} />
+          <img src={media['logomark.png']} alt="" width={52} height={53} style={{ width: 52, height: 53 }} />
           <span style={{ fontFamily: 'var(--font-head)', fontWeight: 700, fontSize: 'clamp(16px, 4.4vw, 20px)', whiteSpace: 'nowrap', lineHeight: 1.15, color: '#1D4753' }}>Hải Hương<br />Ceramics</span>
         </Link>
         <nav className="nav" aria-label="Menu chính" style={{ display: 'flex', gap: 28, fontWeight: 500 }}>

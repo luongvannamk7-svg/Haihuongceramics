@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { COMPANY } from '@/lib/company'
+import { media } from '@/lib/media'
 
 export const metadata: Metadata = {
   title: 'Công trình | Hải Hương Ceramics',
@@ -12,27 +13,27 @@ const projects: { name: string; supplied: string; photos: string[][] }[] = [
     name: 'Phoenix Spa & Wellness',
     supplied: 'Gạch, thiết bị vệ sinh và điện nước',
     photos: [
-      ['/home/phoenix.jpg', 'Hồ bơi ốp lát ô vuông xanh rêu và đen trước tòa nhà trắng mái gỗ'],
-      ['/du-an/phoenix-2.jpg', 'Phòng tắm ốp đá xám với bồn tắm và chậu đá'],
-      ['/du-an/phoenix-3.jpg', 'Lối đi lát gạch cạnh hồ bơi'],
-      ['/du-an/phoenix-4.jpg', 'Hành lang lát gạch ca rô đen trắng'],
+      [media['phoenix.jpg'], 'Hồ bơi ốp lát ô vuông xanh rêu và đen trước tòa nhà trắng mái gỗ'],
+      [media['phoenix-2.jpg'], 'Phòng tắm ốp đá xám với bồn tắm và chậu đá'],
+      [media['phoenix-3.jpg'], 'Lối đi lát gạch cạnh hồ bơi'],
+      [media['phoenix-4.jpg'], 'Hành lang lát gạch ca rô đen trắng'],
     ],
   },
   {
     name: 'Ikigai Retreat',
     supplied: 'Ngói Kobeco và thiết bị điện nước',
     photos: [
-      ['/home/ikigai.jpg', 'Các căn nhà tường trắng lợp ngói màu ghi đen quanh sân lát đá'],
-      ['/du-an/ikigai-2.jpg', 'Dãy nhà lợp ngói ghi đen trong thung lũng lúc bình minh'],
-      ['/du-an/ikigai-3.jpg', 'Mái ngói ghi đen nhìn từ trên cao'],
+      [media['ikigai.jpg'], 'Các căn nhà tường trắng lợp ngói màu ghi đen quanh sân lát đá'],
+      [media['ikigai-2.jpg'], 'Dãy nhà lợp ngói ghi đen trong thung lũng lúc bình minh'],
+      [media['ikigai-3.jpg'], 'Mái ngói ghi đen nhìn từ trên cao'],
     ],
   },
   {
     name: 'Vigolando Resort, Vân Hồ',
     supplied: 'Toàn bộ gạch',
     photos: [
-      ['/home/vigolando.jpg', 'Phòng nghỉ với giường lớn, sàn sáng bóng và cửa kính nhìn ra đồi'],
-      ['/du-an/vigolando-2.jpg', 'Phòng nghỉ nhìn vào phòng tắm kính, sàn lát gạch sáng'],
+      [media['vigolando.jpg'], 'Phòng nghỉ với giường lớn, sàn sáng bóng và cửa kính nhìn ra đồi'],
+      [media['vigolando-2.jpg'], 'Phòng nghỉ nhìn vào phòng tắm kính, sàn lát gạch sáng'],
     ],
   },
   {

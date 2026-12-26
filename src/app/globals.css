@@ -65,6 +65,12 @@ h1, h2, h3 { font-family: var(--font-head); }
 .hh.bar, .hh .burger { display: none; }
 .hh .menu { display: none; }
 
+@media (max-width: 1240px) {
+  .hh .tel { display: none; }
+  .hh .top { gap: 24px !important; }
+  .hh .top .nav { gap: 22px !important; }
+}
+
 @media (max-width: 1000px) {
   .hh .w { padding: 0 20px; }
   .hh .nav, .hh .tel, .hh .zalo { display: none !important; }

@@ -7,6 +7,7 @@ import './globals.css'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import FloatingButtons from '@/components/FloatingButtons'
+import { media } from '@/lib/media'
 
 export const metadata: Metadata = {
   title: 'Hải Hương Ceramics – Gạch ốp lát, ngói, thiết bị vệ sinh tại Sơn La',
@@ -16,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Hải Hương Ceramics',
     description: 'Gạch ốp lát, ngói và thiết bị vệ sinh tại Sơn La',
-    images: ['/home/showroom2.jpg'],
+    images: [media['showroom2.jpg']],
     type: 'website',
     locale: 'vi_VN',
   },

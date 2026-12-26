@@ -4,6 +4,7 @@ import { COMPANY } from '@/lib/company'
 import { sendForm } from '@/lib/sendForm'
 import Image from 'next/image'
 import { MapPin, Phone, Check, Building2, Award, TrendingUp, Users } from 'lucide-react'
+import { media } from '@/lib/media'
 
 const dealers = [
   {
@@ -76,7 +77,7 @@ export default function DealerPage() {
       {/* Hero */}
       <section className="relative bg-[#16292F] py-24 overflow-hidden">
         <div className="absolute inset-0 opacity-15">
-          <Image src="/home/kho.jpg" alt="" fill className="object-cover" />
+          <Image src={media['kho.jpg']} alt="" fill className="object-cover" />
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 text-center text-white">
           <p className="text-[#C7A97B] text-xs font-medium uppercase tracking-[0.3em] mb-3">Hệ Thống Phân Phối</p>
